@@ -1,0 +1,173 @@
+{
+  "categories": [
+    {
+      "id": "shorts",
+      "name": "Shorts",
+      "description": "Conforto urbano com estilo impactante",
+      "displayOrder": 1
+    },
+    {
+      "id": "camisas",
+      "name": "Camisas",
+      "description": "Essenciais que definem o look",
+      "displayOrder": 2
+    },
+    {
+      "id": "blusas",
+      "name": "Blusas",
+      "description": "Layering premium para todo dia",
+      "displayOrder": 3
+    },
+    {
+      "id": "conjuntos",
+      "name": "Conjuntos",
+      "description": "Sets completos para arrasar",
+      "displayOrder": 4
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "VOID Hoodie",
+      "category": "blusas",
+      "price": 199,
+      "originalPrice": 199,
+      "description": "Premium Oversized",
+      "image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 400'><defs><linearGradient id='grad' x1='0%' y1='0%' x2='100%' y2='100%'><stop offset='0%' style='stop-color:%2300FF88;stop-opacity:0.2'/><stop offset='100%' style='stop-color:%23000000;stop-opacity:1'/></linearGradient></defs><rect fill='url(%23grad)' width='300' height='400'/><text x='150' y='200' font-size='32' fill='%2300FF88' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>VOID</text></svg>",
+      "badge": "Limited",
+      "stock": 3,
+      "isNew": false,
+      "isLimited": true,
+      "rating": 5
+    },
+    {
+      "id": 2,
+      "name": "NEON Cargo Pants",
+      "category": "shorts",
+      "price": 159,
+      "originalPrice": 159,
+      "description": "Tapered Fit",
+      "image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 400'><defs><linearGradient id='grad2' x1='0%' y1='0%' x2='100%' y2='100%'><stop offset='0%' style='stop-color:%23FF0050;stop-opacity:0.2'/><stop offset='100%' style='stop-color:%23000000;stop-opacity:1'/></linearGradient></defs><rect fill='url(%23grad2)' width='300' height='400'/><text x='150' y='200' font-size='32' fill='%23FF0050' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>NEON</text></svg>",
+      "badge": "Novo",
+      "stock": 15,
+      "isNew": true,
+      "isLimited": false,
+      "rating": 4
+    },
+    {
+      "id": 3,
+      "name": "Oversized Tee",
+      "category": "camisas",
+      "price": 89,
+      "originalPrice": 89,
+      "description": "100% Algodão Premium",
+      "image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 400'><rect fill='%231A1A1A'/><text x='150' y='200' font-size='32' fill='%2300FF88' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>TEE</text></svg>",
+      "badge": "Limited",
+      "stock": 5,
+      "isNew": false,
+      "isLimited": true,
+      "rating": 5
+    },
+    {
+      "id": 4,
+      "name": "Urban Jacket",
+      "category": "blusas",
+      "price": 289,
+      "originalPrice": 289,
+      "description": "Technical Fabric",
+      "image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 400'><defs><linearGradient id='grad3' x1='0%' y1='0%' x2='100%' y2='100%'><stop offset='0%' style='stop-color:%231A1A1A;stop-opacity:1'/><stop offset='100%' style='stop-color:%23000000;stop-opacity:1'/></linearGradient></defs><rect fill='url(%23grad3)' width='300' height='400'/><text x='150' y='200' font-size='32' fill='%23BFBFBF' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>COAT</text></svg>",
+      "badge": null,
+      "stock": 20,
+      "isNew": false,
+      "isLimited": false,
+      "rating": 4
+    },
+    {
+      "id": 5,
+      "name": "Classic Tee Branco",
+      "category": "camisas",
+      "price": 69,
+      "originalPrice": 69,
+      "description": "Essencial branco premium",
+      "image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 400'><rect fill='%230A0A0A'/><circle cx='150' cy='200' r='50' fill='%2300FF88' opacity='0.5'/></svg>",
+      "badge": "Novo",
+      "stock": 25,
+      "isNew": true,
+      "isLimited": false,
+      "rating": 5
+    },
+    {
+      "id": 6,
+      "name": "Cargo Shorts Bege",
+      "category": "shorts",
+      "price": 129,
+      "originalPrice": 129,
+      "description": "Bege em estoque",
+      "image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 400'><rect fill='%231A1A1A'/><circle cx='150' cy='200' r='50' fill='%23FF0050' opacity='0.5'/></svg>",
+      "badge": "Novo",
+      "stock": 18,
+      "isNew": true,
+      "isLimited": false,
+      "rating": 4
+    },
+    {
+      "id": 7,
+      "name": "Premium Hoodie",
+      "category": "blusas",
+      "price": 179,
+      "originalPrice": 179,
+      "description": "Premium quality",
+      "image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 400'><rect fill='%230A0A0A'/><circle cx='150' cy='200' r='50' fill='%23BFBFBF' opacity='0.5'/></svg>",
+      "badge": "Novo",
+      "stock": 12,
+      "isNew": true,
+      "isLimited": false,
+      "rating": 5
+    },
+    {
+      "id": 8,
+      "name": "Basic Black Tee",
+      "category": "camisas",
+      "price": 59,
+      "originalPrice": 59,
+      "description": "Classic essential",
+      "image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 400'><rect fill='%231A1A1A'/><text x='150' y='200' font-size='28' fill='%2300FF88' text-anchor='middle' dominant-baseline='middle'>TOP SELLER</text></svg>",
+      "badge": null,
+      "stock": 30,
+      "isNew": false,
+      "isLimited": false,
+      "rating": 5,
+      "sales": 1243
+    },
+    {
+      "id": 9,
+      "name": "Essential Hoodie",
+      "category": "blusas",
+      "price": 149,
+      "originalPrice": 149,
+      "description": "Essential premium",
+      "image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 400'><rect fill='%231A1A1A'/><text x='150' y='200' font-size='28' fill='%2300FF88' text-anchor='middle' dominant-baseline='middle'>TOP SELLER</text></svg>",
+      "badge": null,
+      "stock": 25,
+      "isNew": false,
+      "isLimited": false,
+      "rating": 5,
+      "sales": 987
+    },
+    {
+      "id": 10,
+      "name": "Cargo Pants Black",
+      "category": "shorts",
+      "price": 169,
+      "originalPrice": 169,
+      "description": "Black cargo premium",
+      "image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 400'><rect fill='%231A1A1A'/><text x='150' y='200' font-size='28' fill='%2300FF88' text-anchor='middle' dominant-baseline='middle'>TOP SELLER</text></svg>",
+      "badge": null,
+      "stock": 22,
+      "isNew": false,
+      "isLimited": false,
+      "rating": 4,
+      "sales": 756
+    }
+  ]
+}

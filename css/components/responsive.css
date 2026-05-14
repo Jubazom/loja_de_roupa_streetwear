@@ -1,0 +1,375 @@
+/* ============================================
+   RESPONSIVE UTILITIES & MEDIA QUERIES
+   ============================================ */
+
+/* ============================================
+   MOBILE FIRST - Base styles
+   ============================================ */
+
+@media (max-width: 479px) {
+  /* Extra small devices */
+  h1 { font-size: clamp(24px, 5vw, 40px); }
+  h2 { font-size: clamp(20px, 4vw, 36px); }
+  h3 { font-size: clamp(18px, 3vw, 28px); }
+
+  .container {
+    padding: 0 var(--spacing-sm);
+  }
+
+  .grid {
+    gap: var(--spacing-md);
+  }
+
+  .grid-2,
+  .grid-3,
+  .grid-4 {
+    grid-template-columns: 1fr;
+  }
+
+  section {
+    padding: var(--spacing-xl) 0;
+  }
+
+  .navbar {
+    height: 70px;
+  }
+
+  body {
+    font-size: 14px;
+  }
+}
+
+/* ============================================
+   SMALL DEVICES (480px - 767px)
+   ============================================ */
+
+@media (min-width: 480px) and (max-width: 767px) {
+  .grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .grid-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .grid-2 {
+    grid-template-columns: 1fr;
+  }
+
+  h1 {
+    font-size: clamp(32px, 6vw, 48px);
+  }
+
+  .container {
+    padding: 0 var(--spacing-md);
+  }
+}
+
+/* ============================================
+   TABLETS (768px - 1023px)
+   ============================================ */
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .grid-4 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .grid-3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .grid-2 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  section {
+    padding: var(--spacing-xxxl) 0;
+  }
+
+  .container {
+    padding: 0 var(--spacing-lg);
+  }
+}
+
+/* ============================================
+   DESKTOP (1024px - 1439px)
+   ============================================ */
+
+@media (min-width: 1024px) {
+  .grid-4 {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .grid-3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .grid-2 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .container {
+    padding: 0 var(--spacing-xl);
+  }
+}
+
+/* ============================================
+   WIDE SCREENS (1440px+)
+   ============================================ */
+
+@media (min-width: 1440px) {
+  section {
+    padding: var(--spacing-xxxl) 0;
+  }
+
+  .container {
+    max-width: 1400px;
+    padding: 0 var(--spacing-xxl);
+  }
+}
+
+/* ============================================
+   LANDSCAPE MODE
+   ============================================ */
+
+@media (max-height: 500px) and (orientation: landscape) {
+  .hero {
+    min-height: 200px;
+  }
+
+  section {
+    padding: var(--spacing-lg) 0;
+  }
+}
+
+/* ============================================
+   ASPECT RATIO & IMAGE HANDLING
+   ============================================ */
+
+.card-image {
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+}
+
+.card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ============================================
+   RESPONSIVE TYPOGRAPHY
+   ============================================ */
+
+@media (max-width: 767px) {
+  h1 { letter-spacing: -1px; }
+  h2 { letter-spacing: -1px; }
+  
+  .navbar-menu a {
+    font-size: var(--font-size-xs);
+  }
+}
+
+/* ============================================
+   RESPONSIVE BUTTONS
+   ============================================ */
+
+.btn {
+  min-width: auto;
+}
+
+@media (max-width: 767px) {
+  .btn {
+    padding: var(--spacing-md) var(--spacing-md);
+    font-size: var(--font-size-xs);
+  }
+
+  .btn-primary {
+    box-shadow: 0 0 15px rgba(0, 255, 136, 0.2);
+  }
+}
+
+/* ============================================
+   RESPONSIVE SPACING
+   ============================================ */
+
+@media (max-width: 767px) {
+  :root {
+    --spacing-lg: 16px;
+    --spacing-xl: 24px;
+    --spacing-xxl: 32px;
+    --spacing-xxxl: 40px;
+  }
+}
+
+/* ============================================
+   FLEX RESPONSIVE
+   ============================================ */
+
+.flex-responsive {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-md);
+}
+
+@media (max-width: 767px) {
+  .flex-responsive {
+    flex-direction: column;
+  }
+}
+
+/* ============================================
+   GRID RESPONSIVE
+   ============================================ */
+
+.grid-auto {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: var(--spacing-lg);
+}
+
+@media (max-width: 767px) {
+  .grid-auto {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ============================================
+   SECTION RESPONSIVE
+   ============================================ */
+
+@media (max-width: 767px) {
+  section {
+    padding: var(--spacing-xxl) 0;
+  }
+
+  .section-lg {
+    padding: var(--spacing-xxl) 0;
+  }
+
+  .section-sm {
+    padding: var(--spacing-lg) 0;
+  }
+}
+
+/* ============================================
+   NAVBAR RESPONSIVE
+   ============================================ */
+
+@media (max-width: 767px) {
+  .navbar {
+    height: 70px;
+    padding: 0 var(--spacing-md);
+  }
+
+  .navbar-menu {
+    display: none;
+  }
+
+  .navbar-logo {
+    font-size: var(--font-size-xl);
+  }
+
+  .navbar-actions {
+    gap: var(--spacing-sm);
+  }
+
+  .navbar-icon {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+/* ============================================
+   FORM RESPONSIVE
+   ============================================ */
+
+@media (max-width: 767px) {
+  form {
+    flex-direction: column;
+  }
+
+  input,
+  select,
+  textarea {
+    font-size: 16px; /* Previne zoom no iOS */
+  }
+}
+
+/* ============================================
+   TOUCH DEVICES OPTIMIZATION
+   ============================================ */
+
+@media (hover: none) and (pointer: coarse) {
+  /* Buttons maiores para touch */
+  .btn {
+    min-height: 48px;
+    padding: var(--spacing-md) var(--spacing-lg);
+  }
+
+  /* Remover hover effects, usar active */
+  .btn:hover {
+    transform: none;
+  }
+
+  .btn:active {
+    transform: scale(0.98);
+  }
+
+  .card:hover {
+    transform: none;
+  }
+
+  .card:active {
+    transform: translateY(-2px);
+  }
+}
+
+/* ============================================
+   HIGH DPI / RETINA DISPLAYS
+   ============================================ */
+
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+  .navbar-icon {
+    stroke-width: 1.5px;
+  }
+}
+
+/* ============================================
+   DARK MODE (Se futuro suporte)
+   ============================================ */
+
+@media (prefers-color-scheme: dark) {
+  /* Já é dark mode por padrão, mas manter para escalabilidade */
+}
+
+@media (prefers-color-scheme: light) {
+  /* Para suporte futuro de light mode */
+  body {
+    background-color: var(--color-white);
+    color: var(--color-black);
+  }
+}
+
+/* ============================================
+   PRINT STYLES
+   ============================================ */
+
+@media print {
+  .navbar,
+  .navbar-actions,
+  .btn,
+  footer {
+    display: none;
+  }
+
+  body {
+    background-color: white;
+    color: black;
+  }
+
+  a {
+    color: black;
+    text-decoration: underline;
+  }
+}

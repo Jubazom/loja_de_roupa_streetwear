@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shorts — URBAN COLLECTIVE</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+
+  <!-- ============================================
+       NAVBAR
+       ============================================ -->
+  <nav class="navbar">
+    <div class="navbar-content container">
+      <div class="navbar-logo">◆ URBAN</div>
+      
+      <ul class="navbar-menu">
+        <li><a href="../index.html#home">Home</a></li>
+        <li><a href="../index.html#catalogo">Catálogo</a></li>
+        <li><a href="../index.html#drops">Drops</a></li>
+        <li><a href="../index.html#contato">Contato</a></li>
+      </ul>
+      
+      <div class="navbar-actions">
+        <svg class="navbar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+          <circle cx="11" cy="11" r="8"></circle>
+          <path d="m21 21-4.35-4.35"></path>
+        </svg>
+        <svg class="navbar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+          <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+        </svg>
+        <svg class="navbar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+          <circle cx="9" cy="21" r="1"></circle>
+          <circle cx="20" cy="21" r="1"></circle>
+          <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          <div class="navbar-badge">3</div>
+        </svg>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============================================
+       HERO CATEGORIA
+       ============================================ -->
+  <section style="margin-top: 80px; padding: var(--spacing-xxxl) 0; background: linear-gradient(135deg, rgba(0, 255, 136, 0.1) 0%, rgba(0, 0, 0, 0.5) 100%); text-align: center;">
+    <div class="container">
+      <h1 style="margin-bottom: var(--spacing-md);">Shorts</h1>
+      <p style="color: var(--color-gray-light); font-size: var(--font-size-lg); margin-bottom: var(--spacing-lg);">
+        Conforto urbano com estilo impactante. Explore nossa coleção de shorts premium para o dia a dia.
+      </p>
+      <div style="display: flex; justify-content: center; gap: var(--spacing-md); flex-wrap: wrap; font-size: var(--font-size-sm); color: var(--color-gray-light);">
+        <span>24 Produtos</span>
+        <span>•</span>
+        <span>6 Cores</span>
+        <span>•</span>
+        <span>Frete Grátis</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       PRODUTOS COM FILTROS
+       ============================================ -->
+  <section style="padding: var(--spacing-xxxl) 0;">
+    <div class="container">
+      <div style="display: grid; grid-template-columns: 250px 1fr; gap: var(--spacing-xl);">
+        
+        <!-- SIDEBAR FILTROS -->
+        <aside style="display: none; padding: var(--spacing-lg); background: var(--color-gray-dark); border-radius: var(--radius-lg); height: fit-content;">
+          <h4 style="margin-bottom: var(--spacing-lg);">🔍 Filtros</h4>
+          
+          <!-- Filtro: Tamanho -->
+          <div style="margin-bottom: var(--spacing-xl); padding-bottom: var(--spacing-xl); border-bottom: 1px solid rgba(255, 255, 255, 0.1);">
+            <p style="font-weight: 700; margin-bottom: var(--spacing-md); font-size: var(--font-size-sm); text-transform: uppercase;">Tamanho</p>
+            <div style="display: flex; flex-direction: column; gap: var(--spacing-sm);">
+              <label style="display: flex; align-items: center; gap: var(--spacing-sm); cursor: pointer;">
+                <input type="checkbox" style="width: 16px; height: 16px; cursor: pointer;">
+                <span style="font-size: var(--font-size-sm);">XS</span>
+              </label>
+              <label style="display: flex; align-items: center; gap: var(--spacing-sm); cursor: pointer;">
+                <input type="checkbox" style="width: 16px; height: 16px; cursor: pointer;">
+                <span style="font-size: var(--font-size-sm);">S</span>
+              </label>
+              <label style="display: flex; align-items: center; gap: var(--spacing-sm); cursor: pointer;">
+                <input type="checkbox" checked style="width: 16px; height: 16px; cursor: pointer;">
+                <span style="font-size: var(--font-size-sm);">M</span>
+              </label>
+              <label style="display: flex; align-items: center; gap: var(--spacing-sm); cursor: pointer;">
+                <input type="checkbox" style="width: 16px; height: 16px; cursor: pointer;">
+                <span style="font-size: var(--font-size-sm);">L</span>
+              </label>
+              <label style="display: flex; align-items: center; gap: var(--spacing-sm); cursor: pointer;">
+                <input type="checkbox" style="width: 16px; height: 16px; cursor: pointer;">
+                <span style="font-size: var(--font-size-sm);">XL</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Filtro: Cor -->
+          <div style="margin-bottom: var(--spacing-xl); padding-bottom: var(--spacing-xl); border-bottom: 1px solid rgba(255, 255, 255, 0.1);">
+            <p style="font-weight: 700; margin-bottom: var(--spacing-md); font-size: var(--font-size-sm); text-transform: uppercase;">Cor</p>
+            <div style="display: flex; flex-direction: column; gap: var(--spacing-sm);">
+              <label style="display: flex; align-items: center; gap: var(--spacing-sm); cursor: pointer;">
+                <input type="checkbox" checked style="width: 16px; height: 16px; cursor: pointer;">
+                <span style="font-size: var(--font-size-sm);">Preto</span>
+              </label>
+              <label style="display: flex; align-items: center; gap: var(--spacing-sm); cursor: pointer;">
+                <input type="checkbox" style="width: 16px; height: 16px; cursor: pointer;">
+                <span style="font-size: var(--font-size-sm);">Branco</span>
+              </label>
+              <label style="display: flex; align-items: center; gap: var(--spacing-sm); cursor: pointer;">
+                <input type="checkbox" style="width: 16px; height: 16px; cursor: pointer;">
+                <span style="font-size: var(--font-size-sm);">Cinza</span>
+              </label>
+              <label style="display: flex; align-items: center; gap: var(--spacing-sm); cursor: pointer;">
+                <input type="checkbox" style="width: 16px; height: 16px; cursor: pointer;">
+                <span style="font-size: var(--font-size-sm);">Verde Neon</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Filtro: Preço -->
+          <div style="margin-bottom: var(--spacing-xl); padding-bottom: var(--spacing-xl); border-bottom: 1px solid rgba(255, 255, 255, 0.1);">
+            <p style="font-weight: 700; margin-bottom: var(--spacing-md); font-size: var(--font-size-sm); text-transform: uppercase;">Preço</p>
+            <input type="range" min="0" max="500" value="250" style="width: 100%; cursor: pointer;">
+            <div style="display: flex; justify-content: space-between; margin-top: var(--spacing-md); font-size: var(--font-size-sm); color: var(--color-neon-green);">
+              <span>R$ 0</span>
+              <span>R$ 500+</span>
+            </div>
+          </div>
+
+          <!-- Filtro: Status -->
+          <div>
+            <p style="font-weight: 700; margin-bottom: var(--spacing-md); font-size: var(--font-size-sm); text-transform: uppercase;">Status</p>
+            <div style="display: flex; flex-direction: column; gap: var(--spacing-sm);">
+              <label style="display: flex; align-items: center; gap: var(--spacing-sm); cursor: pointer;">
+                <input type="checkbox" style="width: 16px; height: 16px; cursor: pointer;">
+                <span style="font-size: var(--font-size-sm);">Em Estoque</span>
+              </label>
+              <label style="display: flex; align-items: center; gap: var(--spacing-sm); cursor: pointer;">
+                <input type="checkbox" style="width: 16px; height: 16px; cursor: pointer;">
+                <span style="font-size: var(--font-size-sm);">Novas Chegadas</span>
+              </label>
+              <label style="display: flex; align-items: center; gap: var(--spacing-sm); cursor: pointer;">
+                <input type="checkbox" style="width: 16px; height: 16px; cursor: pointer;">
+                <span style="font-size: var(--font-size-sm);">Em Promoção</span>
+              </label>
+            </div>
+          </div>
+        </aside>
+
+        <!-- GRID DE PRODUTOS -->
+        <div>
+          <!-- HEADER COM ORDENAÇÃO -->
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--spacing-xl); flex-wrap: wrap; gap: var(--spacing-md);">
+            <p style="font-size: var(--font-size-sm); color: var(--color-gray-light);">Mostrando 24 produtos</p>
+            
+            <select style="padding: var(--spacing-md); background-color: var(--color-gray-dark); color: var(--color-white); border: 1px solid var(--color-gray-light); border-radius: var(--radius-md); cursor: pointer; font-family: var(--font-body);">
+              <option>Ordenar por: Relevância</option>
+              <option>Mais Novo</option>
+              <option>Preço: Menor para Maior</option>
+              <option>Preço: Maior para Menor</option>
+              <option>Mais Vendidos</option>
+              <option>Melhor Avaliado</option>
+            </select>
+          </div>
+
+          <!-- PRODUTOS -->
+          <div class="grid grid-4">
+            <!-- Produto 1 -->
+            <div class="card animate-fade-up">
+              <span class="badge badge-new" style="margin-bottom: var(--spacing-md);">Novo</span>
+              <div class="card-image" style="height: 300px;">
+                <img src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 400'><defs><linearGradient id='prod1' x1='0%' y1='0%' x2='100%' y2='100%'><stop offset='0%' style='stop-color:%2300FF88;stop-opacity:0.3'/><stop offset='100%' style='stop-color:%23000000;stop-opacity:1'/></linearGradient></defs><rect fill='url(%23prod1)' width='300' height='400'/><text x='150' y='200' font-size='24' fill='%23BFBFBF' text-anchor='middle' dominant-baseline='middle'>Shorts 1</text></svg>" alt="Produto">
+              </div>
+              <h4 style="margin: var(--spacing-md) 0 var(--spacing-sm) 0;">Classic Shorts</h4>
+              <p style="color: var(--color-gray-light); font-size: var(--font-size-sm); margin-bottom: var(--spacing-md);">Oversized Fit</p>
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--spacing-md);">
+                <span style="font-family: var(--font-primary); font-size: var(--font-size-xl);">R$ 129</span>
+                <span style="color: var(--color-neon-green); font-size: var(--font-size-sm);">⭐⭐⭐⭐⭐</span>
+              </div>
+              <button class="btn btn-primary" style="width: 100%; font-size: 12px; padding: 12px;">Adicionar</button>
+            </div>
+
+            <!-- Produto 2 -->
+            <div class="card animate-fade-up" style="animation-delay: 0.05s;">
+              <div class="card-image" style="height: 300px;">
+                <img src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 400'><rect fill='%231A1A1A'/><text x='150' y='200' font-size='24' fill='%23FF0050' text-anchor='middle' dominant-baseline='middle'>Shorts 2</text></svg>" alt="Produto">
+              </div>
+              <h4 style="margin: var(--spacing-md) 0 var(--spacing-sm) 0;">VOID Cargo</h4>
+              <p style="color: var(--color-gray-light); font-size: var(--font-size-sm); margin-bottom: var(--spacing-md);">Tapered Fit</p>
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--spacing-md);">
+                <span style="font-family: var(--font-primary); font-size: var(--font-size-xl);">R$ 159</span>
+                <span style="color: var(--color-neon-green); font-size: var(--font-size-sm);">⭐⭐⭐⭐</span>
+              </div>
+              <button class="btn btn-primary" style="width: 100%; font-size: 12px; padding: 12px;">Adicionar</button>
+            </div>
+
+            <!-- Produto 3 -->
+            <div class="card animate-fade-up" style="animation-delay: 0.1s;">
+              <span class="badge badge-sale" style="margin-bottom: var(--spacing-md);">-30%</span>
+              <div class="card-image" style="height: 300px;">
+                <img src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 400'><defs><linearGradient id='prod3' x1='0%' y1='0%' x2='100%' y2='100%'><stop offset='0%' style='stop-color:%2300FF88;stop-opacity:0.2'/><stop offset='100%' style='stop-color:%23000000;stop-opacity:1'/></linearGradient></defs><rect fill='url(%23prod3)' width='300' height='400'/><text x='150' y='200' font-size='24' fill='%23BFBFBF' text-anchor='middle' dominant-baseline='middle'>Shorts 3</text></svg>" alt="Produto">
+              </div>
+              <h4 style="margin: var(--spacing-md) 0 var(--spacing-sm) 0;">Basic Shorts</h4>
+              <p style="color: var(--color-gray-light); font-size: var(--font-size-sm); margin-bottom: var(--spacing-md);">Premium Cotton</p>
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--spacing-md);">
+                <div>
+                  <span style="font-family: var(--font-primary); font-size: var(--font-size-xl); color: var(--color-neon-green);">R$ 99</span>
+                  <span style="color: var(--color-gray-light); text-decoration: line-through; font-size: var(--font-size-sm); margin-left: var(--spacing-sm);">R$ 139</span>
+                </div>
+                <span style="color: var(--color-neon-green); font-size: var(--font-size-sm);">⭐⭐⭐⭐⭐</span>
+              </div>
+              <button class="btn btn-primary" style="width: 100%; font-size: 12px; padding: 12px;">Adicionar</button>
+            </div>
+
+            <!-- Produto 4 -->
+            <div class="card animate-fade-up" style="animation-delay: 0.15s;">
+              <span class="badge badge-limited" style="margin-bottom: var(--spacing-md);">Limited</span>
+              <div class="card-image" style="height: 300px;">
+                <img src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 400'><rect fill='%231A1A1A'/><circle cx='150' cy='200' r='60' fill='%2300FF88' opacity='0.3'/></svg>" alt="Produto">
+              </div>
+              <h4 style="margin: var(--spacing-md) 0 var(--spacing-sm) 0;">Limited Edition</h4>
+              <p style="color: var(--color-gray-light); font-size: var(--font-size-sm); margin-bottom: var(--spacing-md);">Exclusive Design</p>
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--spacing-md);">
+                <span style="font-family: var(--font-primary); font-size: var(--font-size-xl);">R$ 179</span>
+                <span style="color: var(--color-neon-green); font-size: var(--font-size-sm);">⭐⭐⭐⭐⭐</span>
+              </div>
+              <button class="btn btn-primary" style="width: 100%; font-size: 12px; padding: 12px;">Adicionar</button>
+            </div>
+
+            <!-- Produtos 5-24 (repetir padrão) -->
+            <!-- Vou adicionar apenas 4 mais para exemplo -->
+            
+            <div class="card animate-fade-up" style="animation-delay: 0.2s;">
+              <div class="card-image" style="height: 300px;">
+                <img src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 400'><defs><linearGradient id='prod5' x1='0%' y1='0%' x2='100%' y2='100%'><stop offset='0%' style='stop-color:%23FF0050;stop-opacity:0.3'/><stop offset='100%' style='stop-color:%23000000;stop-opacity:1'/></linearGradient></defs><rect fill='url(%23prod5)' width='300' height='400'/><text x='150' y='200' font-size='24' fill='%23BFBFBF' text-anchor='middle' dominant-baseline='middle'>Shorts 5</text></svg>" alt="Produto">
+              </div>
+              <h4 style="margin: var(--spacing-md) 0 var(--spacing-sm) 0;">Street Shorts</h4>
+              <p style="color: var(--color-gray-light); font-size: var(--font-size-sm); margin-bottom: var(--spacing-md);">Slim Fit</p>
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--spacing-md);">
+                <span style="font-family: var(--font-primary); font-size: var(--font-size-xl);">R$ 119</span>
+                <span style="color: var(--color-neon-green); font-size: var(--font-size-sm);">⭐⭐⭐⭐</span>
+              </div>
+              <button class="btn btn-primary" style="width: 100%; font-size: 12px; padding: 12px;">Adicionar</button>
+            </div>
+
+            <div class="card animate-fade-up" style="animation-delay: 0.25s;">
+              <span class="badge badge-new" style="margin-bottom: var(--spacing-md);">Novo</span>
+              <div class="card-image" style="height: 300px;">
+                <img src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 400'><rect fill='%230A0A0A'/><text x='150' y='200' font-size='24' fill='%23BFBFBF' text-anchor='middle' dominant-baseline='middle'>Shorts 6</text></svg>" alt="Produto">
+              </div>
+              <h4 style="margin: var(--spacing-md) 0 var(--spacing-sm) 0;">Neon Shorts</h4>
+              <p style="color: var(--color-gray-light); font-size: var(--font-size-sm); margin-bottom: var(--spacing-md);">Bold Design</p>
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--spacing-md);">
+                <span style="font-family: var(--font-primary); font-size: var(--font-size-xl);">R$ 139</span>
+                <span style="color: var(--color-neon-green); font-size: var(--font-size-sm);">⭐⭐⭐⭐⭐</span>
+              </div>
+              <button class="btn btn-primary" style="width: 100%; font-size: 12px; padding: 12px;">Adicionar</button>
+            </div>
+
+            <div class="card animate-fade-up" style="animation-delay: 0.3s;">
+              <div class="card-image" style="height: 300px;">
+                <img src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 400'><rect fill='%231A1A1A'/><circle cx='150' cy='200' r='50' fill='%23BFBFBF' opacity='0.5'/></svg>" alt="Produto">
+              </div>
+              <h4 style="margin: var(--spacing-md) 0 var(--spacing-sm) 0;">Gray Shorts</h4>
+              <p style="color: var(--color-gray-light); font-size: var(--font-size-sm); margin-bottom: var(--spacing-md);">Neutral Tone</p>
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--spacing-md);">
+                <span style="font-family: var(--font-primary); font-size: var(--font-size-xl);">R$ 109</span>
+                <span style="color: var(--color-neon-green); font-size: var(--font-size-sm);">⭐⭐⭐⭐</span>
+              </div>
+              <button class="btn btn-primary" style="width: 100%; font-size: 12px; padding: 12px;">Adicionar</button>
+            </div>
+
+            <div class="card animate-fade-up" style="animation-delay: 0.35s;">
+              <span class="badge badge-sale" style="margin-bottom: var(--spacing-md);">-15%</span>
+              <div class="card-image" style="height: 300px;">
+                <img src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 400'><rect fill='%231A1A1A'/><text x='150' y='200' font-size='24' fill='%2300FF88' text-anchor='middle' dominant-baseline='middle'>Shorts 8</text></svg>" alt="Produto">
+              </div>
+              <h4 style="margin: var(--spacing-md) 0 var(--spacing-sm) 0;">Premium Shorts</h4>
+              <p style="color: var(--color-gray-light); font-size: var(--font-size-sm); margin-bottom: var(--spacing-md);">High Quality</p>
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--spacing-md);">
+                <div>
+                  <span style="font-family: var(--font-primary); font-size: var(--font-size-xl); color: var(--color-neon-green);">R$ 144</span>
+                  <span style="color: var(--color-gray-light); text-decoration: line-through; font-size: var(--font-size-sm); margin-left: var(--spacing-sm);">R$ 169</span>
+                </div>
+                <span style="color: var(--color-neon-green); font-size: var(--font-size-sm);">⭐⭐⭐⭐⭐</span>
+              </div>
+              <button class="btn btn-primary" style="width: 100%; font-size: 12px; padding: 12px;">Adicionar</button>
+            </div>
+          </div>
+
+          <!-- PAGINAÇÃO -->
+          <div style="display: flex; justify-content: center; gap: var(--spacing-md); margin-top: var(--spacing-xxxl);">
+            <button class="btn btn-ghost">← Anterior</button>
+            <button class="btn btn-primary" style="width: 40px; padding: 0;">1</button>
+            <button class="btn btn-ghost" style="width: 40px; padding: 0;">2</button>
+            <button class="btn btn-ghost" style="width: 40px; padding: 0;">3</button>
+            <span style="display: flex; align-items: center; color: var(--color-gray-light);">...</span>
+            <button class="btn btn-ghost">Próxima →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       FOOTER
+       ============================================ -->
+  <footer style="background-color: var(--color-gray-dark); border-top: 1px solid rgba(255, 255, 255, 0.1); padding: var(--spacing-xxxl) 0 var(--spacing-xl); margin-top: var(--spacing-xxxl);">
+    <div class="container">
+      <div style="text-align: center; margin-bottom: var(--spacing-xl);">
+        <button class="btn btn-secondary">← Voltar para Home</button>
+      </div>
+      <p style="text-align: center; font-size: var(--font-size-sm); color: var(--color-gray-light);">
+        © 2024 URBAN COLLECTIVE. Todos os direitos reservados.
+      </p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
